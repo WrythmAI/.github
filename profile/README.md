@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://wrythm.tech"><img src="https://img.shields.io/badge/Website-wrythm.tech-10B981?style=flat-square&labelColor=0B0F19" alt="wrythm.tech"/></a>
-  <a href="https://huggingface.co/WrythmAI"><img src="https://img.shields.io/badge/Hugging_Face-WrythmAI-38BDF8?style=flat-square&labelColor=0B0F19" alt="Hugging Face"/></a>
-  <a href="https://github.com/WrythmAI/Alok-30B"><img src="https://img.shields.io/badge/GitHub-Alok--30B-A78BFA?style=flat-square&labelColor=0B0F19" alt="GitHub Alok-30B"/></a>
-  <a href="https://huggingface.co/collections/WrythmAI/alok-30b-6b2f8e1718d2a81a94884c5a"><img src="https://img.shields.io/badge/Collection-Alok--30B-334155?style=flat-square&labelColor=0B0F19" alt="HF Collection"/></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-334155?style=flat-square&labelColor=0B0F19" alt="Apache 2.0"/></a>
+  <a href="https://wrythm.tech"><img src="https://img.shields.io/badge/Website-wrythm.tech-FF3B1F?style=flat-square&labelColor=111216" alt="wrythm.tech"/></a>
+  <a href="https://huggingface.co/WrythmAI"><img src="https://img.shields.io/badge/Hugging_Face-WrythmAI-23242B?style=flat-square&labelColor=111216" alt="Hugging Face"/></a>
+  <a href="https://github.com/WrythmAI/Alok-30B"><img src="https://img.shields.io/badge/GitHub-Alok--30B-23242B?style=flat-square&labelColor=111216" alt="GitHub Alok-30B"/></a>
+  <a href="https://huggingface.co/collections/WrythmAI/alok-30b-6b2f8e1718d2a81a94884c5a"><img src="https://img.shields.io/badge/Collection-Alok--30B-23242B?style=flat-square&labelColor=111216" alt="HF Collection"/></a>
+  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-23242B?style=flat-square&labelColor=111216" alt="Apache 2.0"/></a>
 </p>
 
 # Wrythm AI
