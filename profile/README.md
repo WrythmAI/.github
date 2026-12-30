@@ -1,41 +1,55 @@
 <p align="center">
-  <img src="https://huggingface.co/WrythmAI/Alok-30B/resolve/main/assets/alok_hero_banner.png" alt="Wrythm AI — Open-Weights Multimodal Reasoning" width="100%"/>
+  <img src="https://huggingface.co/WrythmAI/Alok-30B/resolve/main/assets/alok30b_hero_banner.png" alt="Wrythm AI — Alok-30B Flagship Open-Weights Release" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/WrythmAI"><img src="https://img.shields.io/badge/Hugging_Face-WrythmAI-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
-  <a href="https://github.com/wrythmai/Alok-30B"><img src="https://img.shields.io/badge/Flagship_Repo-Alok--30B-0EA5E9?style=flat-square&logo=github" alt="Alok-30B"/></a>
-  <a href="https://huggingface.co/collections/WrythmAI/alok-30b-6b2f8e1718d2a81a94884c5a"><img src="https://img.shields.io/badge/Collection-Alok--30B-818CF8?style=flat-square" alt="Collection"/></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-10B981?style=flat-square" alt="Apache 2.0"/></a>
+  <a href="https://wrythm.tech"><img src="https://img.shields.io/badge/Website-wrythm.tech-10B981?style=flat-square&labelColor=0B0F19" alt="wrythm.tech"/></a>
+  <a href="https://huggingface.co/WrythmAI"><img src="https://img.shields.io/badge/Hugging_Face-WrythmAI-38BDF8?style=flat-square&labelColor=0B0F19" alt="Hugging Face"/></a>
+  <a href="https://github.com/WrythmAI/Alok-30B"><img src="https://img.shields.io/badge/GitHub-Alok--30B-A78BFA?style=flat-square&labelColor=0B0F19" alt="GitHub Alok-30B"/></a>
+  <a href="https://huggingface.co/collections/WrythmAI/alok-30b-6b2f8e1718d2a81a94884c5a"><img src="https://img.shields.io/badge/Collection-Alok--30B-334155?style=flat-square&labelColor=0B0F19" alt="HF Collection"/></a>
+  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-334155?style=flat-square&labelColor=0B0F19" alt="Apache 2.0"/></a>
 </p>
 
 # Wrythm AI
 
-**Wrythm AI** (founded by **Shivraj Gurjar**) is an open-weights AI research lab building frontier-density multimodal reasoning models, high-throughput inference engines, and accessible developer tools under permissive open-source licenses.
+**Wrythm AI** (founded by **Shivraj Gurjar** · [`wrythm.tech`](https://wrythm.tech) · `wrythmai@gmail.com`) is an independent open-weights AI research lab building **frontier-density multimodal reasoning models**, mathematically lossless speculative decoding pipelines, and practical deployment tools under **Apache 2.0**.
+
+> *Intelligence Without Excess.*
+
+---
 
 ## Flagship Release — `Alok-30B` (Apache 2.0)
 
-| Release Component | Hub | Highlights |
+| Component | Hub | Verified Highlights |
 |---|---|---|
-| **[`wrythmai/Alok-30B`](https://github.com/wrythmai/Alok-30B)** | GitHub | `AlokMetalDecoderV4` FP8 engine, `Alok High` test-time engine, cookbooks, serving & benchmarks |
-| **[`WrythmAI/Alok-30B`](https://huggingface.co/WrythmAI/Alok-30B)** | Hugging Face | `29.78B` Dense `BF16` Master · Native `1.8B` Vision · `1M` Context · Unified 4-Mode Reasoning Dial |
-| **[`WrythmAI/Alok-30B-GGUF`](https://huggingface.co/WrythmAI/Alok-30B-GGUF)** | Hugging Face | Official `imatrix` `Q8_0` (`0.00087` KLD), `Q6_K` (`0.00210` KLD), `UD-Q4_K_XL` (`0.00921` KLD) + `mmproj` |
-| **[`WrythmAI/Alok-30B-assistant`](https://huggingface.co/WrythmAI/Alok-30B-assistant)** | Hugging Face | `1.75 GB` `DFlash-2` parallel block speculative drafter (`0`-drift lossless `DTW`) |
+| **[`WrythmAI/Alok-30B`](https://github.com/WrythmAI/Alok-30B)** | GitHub | Serving scripts (`llama.cpp`, `vLLM`, `SGLang`, Ollama), image/video examples, `Alok-SV`, `chat_template_v3`, verified JSON & CI |
+| **[`WrythmAI/Alok-30B`](https://huggingface.co/WrythmAI/Alok-30B)** | Hugging Face | `29.78B` Pure `BF16` (`59.6 GB`, `12` shards, `809/809` `ViT-G/14` vision tensors, `1M` context) · **9 Live HF Leaderboards** |
+| **[`WrythmAI/Alok-30B-GGUF`](https://huggingface.co/WrythmAI/Alok-30B-GGUF)** | Hugging Face | 4 official **128-chunk imatrix** GGUFs (`Q8_0` `27.58 GiB` down to `UD-IQ4_XS` **`14.99 GiB`**) + `mmproj` + **`1.88 GB`** INT4 `DFlash-2` |
+| **[`WrythmAI/Alok-30B-assistant`](https://huggingface.co/WrythmAI/Alok-30B-assistant)** | Hugging Face | Companion **`5.54 GB` Pure `BF16` `DFlash-2`** lossless speculative drafter (`up to 3.07× / 220.0 tok/s`) |
 
-## Verified Headline Highlights (`Alok-30B High`)
+### Verified Headline Scores (Pure BF16 · `High=512` · Zero Tools · Zero Grammar)
 
-* **`95.12%`** Full HumanEval (`164/164`) · **`95.8%`** ARC-Challenge (`96.7%` Instant) · **`95.0%`** GSM8K (`Instant`) · **`78.0%`** MATH-500
-* **`100.0%`** Terminal CLI/SQLite · **`100.0%`** Physics & Symbolic Math · **`100.0%`** Cluttered 18-Widget Multimodal GUI (`4/4` visual injection immunity) · **`100.0%`** Unknowable Citation Abstention
-* **Sub-0.01 KLD 4-Bit Local Serving:** `Alok-30B-UD-Q4_K_XL.gguf` (`18.24 GB`, **`0.00921` Mean KLD**, **`96.42%` Top-1**) fits a single `24 GB` GPU or `32 GB` Mac at **`86.8 tok/s`** on MI300X
+- **9 Live HF Leaderboards:** IFStruct v1.0 **`96.90%`** · GPQA Diamond **`91.41%`** · AIME 2026 **`95.83%`** · AIME 2025 **`95.83%`** · HMMT Feb 2026 **`87.88%`** · GSM8K **`97.04%`** · MMLU-Pro **`85.90%`** (`12,032`) · MMMU-Pro Vision **`77.63%`** (`1,730`) · IFBench **`75.67%`**
+- **Vaulted Standards:** MATH-500 **`99.20%`** · IFEval **`91.31%` / `93.46%`** · LiveCodeBench v6 **`91.19%`** · HumanEval **`99.39%` / `93.90%+`** · MBPP **`96.03%` / `79.89%+`**
+- **Local & Edge:** Flat **`96.0%`** MATH-100 retention across all 4 GGUFs (`14.99–27.58 GiB`), up to **`220.0 tok/s`** (`3.07×`) lossless `DFlash-2`.
 
-## Run `Alok-30B` Locally in One Command
+## Quick Launch
 
 ```bash
-# Ollama (Peak-IQ 4-Bit UD-Q4_K_XL — single 24 GB GPU / 32 GB Mac)
+# Ollama (single 24 GB GPU / 32 GB Mac; use :UD-IQ4_XS for 16 GB VRAM)
 ollama run hf.co/WrythmAI/Alok-30B-GGUF:UD-Q4_K_XL
 
-# llama.cpp Server (OpenAI API + Web UI + Native Vision)
-llama-server -hf WrythmAI/Alok-30B-GGUF:UD-Q4_K_XL \
-  --mmproj-url https://huggingface.co/WrythmAI/Alok-30B-GGUF/resolve/main/mmproj-Alok-30B-Q8_0.gguf \
-  -ngl 99 --jinja -fa on -c 32768 --port 8080
+# llama.cpp Server (Vision + Lossless DFlash-2)
+git clone https://github.com/WrythmAI/Alok-30B && cd Alok-30B
+bash serving/llama_cpp_serve.sh
 ```
+
+---
+
+<p align="center">
+  <a href="https://wrythm.tech">wrythm.tech</a> &nbsp;·&nbsp;
+  <a href="https://x.com/wrythmai">X (@wrythmai)</a> &nbsp;·&nbsp;
+  <a href="https://youtube.com/@WrythmAi">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/wrythmai">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:wrythmai@gmail.com">wrythmai@gmail.com</a>
+</p>
